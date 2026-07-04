@@ -15,7 +15,7 @@ function updateTimeline() {
         }
         let text = element.dataset.template;
         // replace {relationship-start} with time since 6/24/2026 11:57 AM
-        const startDate = new Date('2026-06-24T16:57:00Z');
+        const startDate = new Date('2026-06-24T09:57:00Z');
         const now = new Date();
         const diff = now - startDate;
         const totalSeconds = Math.floor(diff / 1000);
